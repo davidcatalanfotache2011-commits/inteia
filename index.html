@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INTEIA - Instituto de Innovación y Tecnología Educativa</title>
+    <style>
+        :root {
+            --azul-institucional: #1a4a7c;
+            --dorado-accent: #b89551;
+            --gris-claro: #f4f4f4;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 4px solid var(--azul-institucional);
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 24px;
+            color: var(--azul-institucional);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #555;
+            font-weight: 500;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(26, 74, 124, 0.8), rgba(26, 74, 124, 0.8)), 
+                        url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            color: white;
+            padding: 100px 50px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .seccion-titulo {
+            text-align: center;
+            border-bottom: 2px solid var(--dorado-accent);
+            padding-bottom: 10px;
+            margin-bottom: 40px;
+            color: var(--azul-institucional);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .tarjeta {
+            background: var(--gris-claro);
+            padding: 20px;
+            border-radius: 5px;
+            border-left: 5px solid var(--azul-institucional);
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            padding: 40px 50px;
+            margin-top: 50px;
+            font-size: 0.9em;
+        }
+
+        .sello {
+            border: 1px solid #444;
+            padding: 10px;
+            display: inline-block;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">INTEIA</div>
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Proyectos</a>
+        <a href="#">Publicaciones</a>
+        <a href="#">Transparencia</a>
+        <a href="#">Contacto</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Instituto de Innovación y Tecnología Educativa Aplicada</h1>
+    <p>Impulsando la transformación digital de las aulas en el territorio nacional.</p>
+</section>
+
+<div class="container">
+    <h2 class="seccion-titulo">Líneas de Investigación</h2>
+    <div class="grid">
+        <div class="tarjeta">
+            <h3>Aprendizaje Adaptativo</h3>
+            <p>Implementación de algoritmos para la personalización de itinerarios didácticos en entornos virtuales.</p>
+        </div>
+        <div class="tarjeta">
+            <h3>Infraestructura Digital</h3>
+            <p>Optimización de recursos en la nube y gestión de almacenamiento masivo para instituciones académicas.</p>
+        </div>
+        <div class="tarjeta">
+            <h3>Capacitación Docente</h3>
+            <p>Programas de acreditación en competencias digitales conforme al marco de referencia europeo.</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div style="display: flex; justify-content: space-between; flex-wrap: wrap;">
+        <div>
+            <h4>INTEIA - Sede Central</h4>
+            <p>Paseo de la Castellana, 256<br>28046 Madrid, España</p>
+        </div>
+        <div>
+            <h4>Documentación</h4>
+            <p>Aviso Legal<br>Política de Privacidad<br>Portal de Transparencia</p>
+        </div>
+    </div>
+    <div class="sello">
+        Organismo de Cooperación Tecno-Educativa | Registro de Entidades: 2800-A92
+    </div>
+</footer>
+
+</body>
+</html>
